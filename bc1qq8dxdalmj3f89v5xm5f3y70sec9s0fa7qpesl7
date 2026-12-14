@@ -1,0 +1,12 @@
+GPT-4 & GPT-3.5 (legacy)
+
+import tiktoken
+
+tokens = [
+    9081, 16, 28679, 23, 67, 9902, 7828, 73, 18, 69, 4578, 85, 20,
+    56871, 20, 69, 18, 88, 2031, 5132, 24, 82, 15, 3716, 22, 80, 20975, 75, 22
+]
+
+for encoding_name in ["cl100k_base", "o200k_base"]:
+    enc = tiktoken.get_encoding(encoding_name)
+    print(encoding_name, "->", enc.decode(tokens))
